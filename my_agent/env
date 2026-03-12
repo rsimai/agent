@@ -1,0 +1,4 @@
+GOOGLE_API_KEY="put your vertex key here and copy to .env"
+MCP_FILESYSTEM_ROOTS="/tmp,/proc/"
+MCP_CONFIRMATION_MODE=chat
+MCP_REQUIRE_CONFIRMATION=false

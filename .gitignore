@@ -1,0 +1,20 @@
+# Python cache artifacts
+__pycache__/
+*.py[cod]
+
+# Local virtual environments
+.venv/
+venv/
+
+# Environment files (never commit secrets)
+.env
+**/.env
+.env.*
+**/.env.*
+
+# ADK local state
+my_agent/.adk/
+
+# OS/editor noise
+.DS_Store
+.vscode/
